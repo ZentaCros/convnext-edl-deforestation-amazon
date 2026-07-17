@@ -205,6 +205,7 @@ convnext-edl-deforestation-amazon/
 ├── uncertainty_analysis.py # Post-hoc uncertainty calibration
 ├── figures/               # Generated publication figures
 │   ├── architecture.png   # Full architecture diagram
+│   ├── methodology.png    # 4-phase training pipeline (4K)
 │   ├── study_area_map.png # Brazilian biomes map
 │   └── fig1-6_*.png       # Training, comparison, ablation, uncertainty
 ├── visuals/               # Qualitative prediction panels
@@ -235,7 +236,8 @@ convnext-edl-deforestation-amazon/
 
 ## Training Pipeline
 
-Each epoch runs a 4-phase pipeline:
+![Methodology](figures/methodology.png)
+*Four-phase training pipeline repeated each epoch: (1) supervised training on FDA-styled source patches with real labels; (2) test-time BatchNorm adaptation on unlabeled target patches; (3) ProSFDA prototype filtering to generate high-confidence pseudo-labels; (4) self-training on filtered pseudo-labels. Our ablation study shows Phase 1 alone (FDA-Only) is optimal.*
 
 | Phase | Name | Description |
 |:---|:---|:---|
