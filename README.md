@@ -5,6 +5,10 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Landsat-8](https://img.shields.io/badge/Satellite-Landsat--8-blue)](https://www.usgs.gov/landsat-missions)
+[![CUDA](https://img.shields.io/badge/CUDA-12.0+-76B900?logo=nvidia&logoColor=white)](https://developer.nvidia.com/cuda-toolkit)
+
+> **Keywords:** deforestation detection, domain adaptation, evidential deep learning, remote sensing, satellite imagery, semantic segmentation, Landsat-8, Amazon rainforest, ConvNeXt, Fourier Domain Adaptation (FDA), uncertainty estimation, unsupervised domain adaptation, land use land cover, LULC, change detection, deep learning, PyTorch, environmental monitoring, PRODES, Brazilian Amazon, computer vision, earth observation
 
 ---
 
