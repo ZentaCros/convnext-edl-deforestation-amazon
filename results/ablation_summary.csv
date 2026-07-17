@@ -1,0 +1,9 @@
+config,best_f1
+ablation_fda_only_MA_to_RO_seed42,0.5647851858396995
+ablation_no_self_training_MA_to_RO_seed42,0.5647851858396995
+full_MA_to_RO_seed456,0.5424125725481457
+ablation_no_prosfda_MA_to_RO_seed42,0.51249710989892
+full_MA_to_RO_seed42,0.51249710989892
+source_only_MA_to_RO_seed42,0.5124915837260061
+ablation_no_fda_MA_to_RO_seed42,0.5124915837260061
+full_MA_to_RO_seed123,0.5096412515272044

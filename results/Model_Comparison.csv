@@ -1,0 +1,22 @@
+Metric,Base Paper (FC-DANN),Ours (ConvNeXt + EDL)
+Encoder Architecture,MobileNetV2,ConvNeXt Hybrid
+Decoder Architecture,DeepLabV3+ with ASPP,Transposed Conv Decoder
+Domain Adaptation Module,DANN Discriminator (~1.2M params),FDA (0 params - math only)
+Classification Head,Softmax (2 classes),EDL Dirichlet (2 classes)
+Uncertainty Method,5-model Deep Ensemble,Single EDL model
+Parameters (single model),"~6,700,000","9,548,546"
+Parameters (with uncertainty),"~33,500,000 (5x ensemble)","9,548,546 (same model)"
+Model Size (single),~25.6 MB,36.4 MB
+Model Size (with uncertainty),~127.8 MB,36.4 MB
+Extra Trainable Components,Discriminator network,None
+Training Stability,Unstable (adversarial min-max),Stable (single loss)
+Training Runs Needed,5 (for ensemble uncertainty),1
+Framework,TensorFlow 2,PyTorch 2.x
+GPU Used,Not specified,NVIDIA RTX 4080 (16GB)
+MA to RO F1 (Source-Only),47.3%,51.2% (no FDA)
+MA to RO F1 (Best),59.1% (multi-target DANN),52.2% (single-target FDA)
+PA to RO F1 (Source-Only),20.9%,-
+PA to RO F1 (Best),36.3% (multi-target DANN),59.6% (+23.3%)
+RO to MA F1 (Best),67.8%,54.7%
+Per-pixel Uncertainty,Yes (needs 5 models),"Yes (built-in, 1 model)"
+Human Audit Support,Yes (top 3% uncertain pixels),Yes (confidence-based filtering)

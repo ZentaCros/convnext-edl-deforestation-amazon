@@ -1,0 +1,9 @@
+#,Paper Title,Conference/Journal,Year,Dataset(s) Used,F1 Score,Limitations
+1,Enhancing Deforestation Detection Through Multi-Domain Adaptation with Uncertainty Estimation (Base Paper),Forests (MDPI),2025,Landsat-8 (Amazon & Cerrado),70.80%,Requires 5-model ensemble for uncertainty; adversarial training is unstable
+2,Unsupervised multi-target domain adaptation for deforestation detection in tropical rainforest,ISPRS Annals,2024,Sentinel-2 (Amazon & Cerrado Brazil),84.90%,Binary task; relies on pseudo-label ensemble
+3,Unsupervised domain adaptation by reflection-illumination decoupling for change detection (IRD-CD-UDA),Remote Sensing (MDPI),2024,"LEVIR-CD, SYSU, GZ datasets",61.40%,Assumes similar illumination; varies with source-target similarity
+4,DAM-Net: Domain Adaptation Network with Micro-Labeled Fine-Tuning for Change Detection,IEEE J-STARS,2025,LEVIR-CD and WHU-CD (high-res),83.09%,Requires ~0.3% target labels; binary building change only
+5,Domain-Adapted Remote Sensing for Urban Change Detection Using Weak Supervision from Maps,Multidisciplinary Research,2025,Aerial/satellite (urban Lagos) with OSM labels,72.80%,Relies on OSM data; only binary urban-change
+6,Applicability of pre-trained CNNs in temperate deforestation detection,Eur. J. Remote Sens.,2024,Temperate-forest (European Landsat-8),93.00%,Transfer learning only (no DA); temperate forest only
+7,Deep Transfer Learning for Forest Classification Using Multispectral Satellite Imagery,ISPRS Annals (GIFTS 2025),2025,EuroSAT (Sentinel-2 forest vs non-forest),98.00%,Binary classification; may not generalize to multi-class
+8,Domain Adaptation and Fine-Tuning of a DL Burn Area Segmentation Model (Punjab India),Remote Sensing (MDPI),2025,Sentinel-2 (Portugal Punjab fires),97.00%,Low IoU (0.54); specialized to burn-area only

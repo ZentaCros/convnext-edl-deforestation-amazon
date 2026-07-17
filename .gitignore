@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data (downloaded via download_data.py)
+data/
+*.npy
+
+# Training outputs (reproducible via run_experiments.py)
+checkpoints/
+change_log.md
+
+# Jupyter
+.ipynb_checkpoints/

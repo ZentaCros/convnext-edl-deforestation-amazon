@@ -1,0 +1,8 @@
+metric,value
+total_pixels,25559040
+accuracy,0.5285655
+mean_unc_correct,0.25699112
+mean_unc_incorrect,0.34017697
+unc_ratio,1.3236915
+unc_forest,0.28712353
+unc_deforestation,0.31270868
