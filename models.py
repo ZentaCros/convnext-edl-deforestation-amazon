@@ -143,12 +143,12 @@ class EvidentialDecoder(nn.Module):
         
         return evidence
 
-class DeforestationSOTA(nn.Module):
+class FADENet(nn.Module):
     def __init__(self, in_channels=14, num_classes=2, base_dim=128):
         super().__init__()
         self.encoder = HybridEncoder(in_channels=in_channels, base_dim=base_dim)
         self.decoder = EvidentialDecoder(base_dim=base_dim, num_classes=num_classes)
-        log_change(f"Initialized EXPERIMENTAL Hyper-Scaled DeforestationSOTA Model (base_dim={base_dim}). Input Channels: {in_channels}", "ARCHITECTURE")
+        log_change(f"Initialized FADE-Net (base_dim={base_dim}). Input Channels: {in_channels}", "ARCHITECTURE")
 
     def forward(self, x, return_features=False):
         feat_high_res, feat_global = self.encoder(x)

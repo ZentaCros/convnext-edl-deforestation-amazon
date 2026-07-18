@@ -39,7 +39,7 @@ We reimplemented and improved a recent deforestation detection system ([de Moura
 ![Architecture](figures/architecture.png)
 *End-to-end pipeline: (1) FDA swaps low-frequency amplitude between source and target domains via FFT — zero learnable parameters; (2) ConvNeXt encoder extracts features through CNN stem + 7×7 depthwise convolution blocks; (3) Evidential decoder produces Dirichlet distribution parameters via Softplus activation, yielding both predictions and uncertainty maps.*
 
-### Model: `DeforestationSOTA` — 9,548,546 parameters
+### Model: `FADENet` — 9,548,546 parameters
 
 **Encoder** (`HybridEncoder`):
 - CNN Stem: Conv2d(14→128) → BN → ReLU → Conv2d(128→256, stride=2) → 32×32
@@ -197,7 +197,7 @@ convnext-edl-deforestation-amazon/
 ├── README.md
 ├── requirements.txt
 ├── LICENSE
-├── models.py              # DeforestationSOTA (HybridEncoder + EvidentialDecoder)
+├── models.py              # FADENet (HybridEncoder + EvidentialDecoder)
 ├── train.py               # Full 4-phase training pipeline with visualization
 ├── loss.py                # Weighted EDL loss with KL divergence regularization
 ├── dataset.py             # PyTorch Dataset with FDA style transfer

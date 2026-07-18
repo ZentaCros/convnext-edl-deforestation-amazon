@@ -10,7 +10,7 @@ from sklearn.metrics import f1_score, precision_score, recall_score
 
 from utils import log_change
 from dataset import DeforestationDataset
-from models import DeforestationSOTA
+from models import FADENet
 from loss import weighted_edl_loss
 
 import warnings
@@ -215,11 +215,11 @@ def main(args):
         pin_memory=True
     )
     
-    model = DeforestationSOTA(in_channels=14, num_classes=2).to(device)
+    model = FADENet(in_channels=14, num_classes=2).to(device)
     optimizer = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=1e-4)
     scaler = torch.cuda.amp.GradScaler() 
     
-    log_change("Initialized DeforestationSOTA and AMP Scaler.", "TRAIN")
+    log_change("Initialized FADE-Net and AMP Scaler.", "TRAIN")
     
     best_f1 = 0.0
     for epoch in range(1, args.epochs + 1):

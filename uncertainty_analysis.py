@@ -12,7 +12,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from torch.utils.data import DataLoader
-from models import DeforestationSOTA
+from models import FADENet
 from dataset import DeforestationDataset
 from utils import log_change
 
@@ -50,7 +50,7 @@ def run_uncertainty_analysis(ckpt_path, target_domain="RO", output_dir="figures"
     os.makedirs(output_dir, exist_ok=True)
     
     # Load model
-    model = DeforestationSOTA(in_channels=14, num_classes=2).to(device)
+    model = FADENet(in_channels=14, num_classes=2).to(device)
     model.load_state_dict(torch.load(ckpt_path, map_location=device))
     model.eval()
     print(f"Loaded checkpoint: {ckpt_path}")

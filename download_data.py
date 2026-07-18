@@ -3,7 +3,7 @@ import gdown
 from utils import log_change
 
 def download_datasets():
-    data_dir = "SOTA_Deforestation_PyTorch/data"
+    data_dir = "data"
     os.makedirs(data_dir, exist_ok=True)
     
     # Paper Google Drive Links (Folder IDs)
