@@ -1,6 +1,6 @@
 # 🛰️ ConvNeXt-EDL-Deforestation-Amazon
 
-### Fourier Domain Adaptation with Evidential Deep Learning for Source-Free Cross-Domain Deforestation Detection in the Brazilian Amazon
+### Fourier Domain Adaptation with Evidential Deep Learning for Cross-Domain Deforestation Detection in the Brazilian Amazon
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org)
@@ -270,7 +270,7 @@ If you use this code or build upon this work, please cite:
 ```bibtex
 @misc{azeem2026convnext_edl_deforestation,
   title   = {Fourier Domain Adaptation with Evidential Deep Learning for
-             Source-Free Cross-Domain Deforestation Detection},
+             Cross-Domain Deforestation Detection},
   author  = {Muhammad Hamza Azeem},
   year    = {2026},
   url     = {https://github.com/ZentaCros/convnext-edl-deforestation-amazon}
