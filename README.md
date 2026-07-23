@@ -74,13 +74,13 @@ We reimplemented and improved a recent deforestation detection system ([de Moura
 
 ### Cross-Domain F1-Score (Mean ± Std, 3 seeds)
 
-| Domain Pair | Our Result | Base Paper Best | Δ |
-|:---|:---:|:---:|:---:|
-| **PA → RO** | **59.6% ± 0.7%** | 36.3% | **+23.3 pp** ⭐ |
-| MA → RO | 52.2% ± 1.5% | 59.1% | -6.9 pp |
-| RO → MA | 54.7% ± 0.1% | 67.8% | -13.1 pp |
+| Domain Pair | Transfer Type | Our Result | Base Paper Best | Δ |
+|:---|:---|:---:|:---:|:---:|
+| **PA → RO** | Within-biome (Amazon → Amazon) | **59.6% ± 0.7%** | 36.3% | **+23.3 pp** ⭐ |
+| MA → RO | Cross-biome (Cerrado → Amazon) | 52.2% ± 1.5% | 59.1% | -6.9 pp |
+| RO → MA | Cross-biome (Amazon → Cerrado) | 54.7% ± 0.1% | 67.8% | -13.1 pp |
 
-The **PA→RO** result is our headline finding — a **23.3 percentage point improvement** over the base paper's best configuration.
+The **PA→RO** (within-biome) result is our headline finding — a **23.3 percentage point improvement** over the base paper's best configuration. For cross-biome transfers (MA↔RO), structural vegetation differences limit frequency-only style adaptation.
 
 ### Ablation Study (MA→RO, seed 42)
 
@@ -228,7 +228,7 @@ convnext-edl-deforestation-amazon/
 
 | Parameter | Value |
 |:---|:---|
-| Batch size | 256 |
+| Batch size | 64 |
 | Optimizer | AdamW (lr=1e-4, weight_decay=1e-4) |
 | Epochs | 50 |
 | Loss | Weighted EDL (class weights: [0.8, 1.2]) |
